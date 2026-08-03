@@ -1,0 +1,6 @@
+{
+  "name": "Grab Super App",
+  "description": "An interactive super app home screen inspired by Grab featuring services, wallet, promotions, and popular food delivery merchants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

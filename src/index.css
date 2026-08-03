@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f4f4f2;
+    color: #000000;
+  }
+}
+
+/* Bold Typography theme utilities */
+.font-display {
+  font-family: 'Space Grotesk', 'Arial Black', sans-serif;
+}
+
+.font-mono-tag {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.brutalist-border {
+  border: 3px solid #000000;
+}
+
+.brutalist-border-sm {
+  border: 2px solid #000000;
+}
+
+.brutalist-shadow {
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.brutalist-shadow-sm {
+  box-shadow: 2px 2px 0px 0px #000000;
+}
+
+.brutalist-shadow-lg {
+  box-shadow: 6px 6px 0px 0px #000000;
+}
+
+.neon-green {
+  background-color: #00FF00;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
